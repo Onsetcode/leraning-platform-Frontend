@@ -1,7 +1,7 @@
 
 import Signup from "./component/Signup";
 import Courses from "./cources/Cources";
-import Home from "./home/home";
+import Home from "./home/Home";
 import { Navigate, Route, Routes } from "react-router-dom"
 import { Toaster } from 'react-hot-toast';
 import { useAuth } from "./context/AutoProvider";
